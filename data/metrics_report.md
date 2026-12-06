@@ -1,6 +1,6 @@
 # 📊 Coercion Files — Metrics Report
 
-*Updated: 2026-12-06T12:16:41.697718+00:00*
+*Updated: 2026-12-06T22:24:57.048105+00:00*
 
 **ML:** 192 arms · 6 videos · 8 attributed · 0 rewards · 4 penalties
 
@@ -39,11 +39,11 @@ _(abhi koi video impressions ke saath credit nahi hui — CTR agle run mein aaye
       "shorts_views": 333333
     },
     "views": 3789,
-    "videos": 482,
+    "videos": 483,
     "last_growth": 0
   },
   "facebook": {
-    "followers": 540,
+    "followers": 541,
     "minutes_60d": 0,
     "uploads_30d": 0,
     "pct": {
@@ -54,7 +54,7 @@ _(abhi koi video impressions ke saath credit nahi hui — CTR agle run mein aaye
       "followers": 148,
       "minutes": 2000
     },
-    "last_growth": 2
+    "last_growth": 1
   },
   "instagram": {
     "followers": 7,
@@ -68,7 +68,7 @@ _(abhi koi video impressions ke saath credit nahi hui — CTR agle run mein aaye
     },
     "last_growth": 0
   },
-  "last_updated": "2026-12-06T12:16:41.689213+00:00",
+  "last_updated": "2026-12-06T22:24:57.003934+00:00",
   "milestones": {
     "youtube": {
       "milestone": "YT Tier-1 (fan funding)",
@@ -89,7 +89,7 @@ _(abhi koi video impressions ke saath credit nahi hui — CTR agle run mein aaye
         "uploads_30d": 5
       },
       "have": {
-        "followers": 540,
+        "followers": 541,
         "minutes_60d": 0,
         "uploads_30d": 0
       }
