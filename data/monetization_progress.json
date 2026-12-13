@@ -12,12 +12,12 @@
       "subs": 33,
       "shorts_views": 333333
     },
-    "views": 3793,
-    "videos": 506,
+    "views": 3796,
+    "videos": 510,
     "last_growth": 0
   },
   "facebook": {
-    "followers": 544,
+    "followers": 545,
     "minutes_60d": 0,
     "uploads_30d": 0,
     "pct": {
@@ -28,7 +28,7 @@
       "followers": 148,
       "minutes": 2000
     },
-    "last_growth": 0
+    "last_growth": 1
   },
   "instagram": {
     "followers": 7,
@@ -42,7 +42,7 @@
     },
     "last_growth": 0
   },
-  "last_updated": "2026-12-13T01:21:22.106881+00:00",
+  "last_updated": "2026-12-13T18:05:46.691567+00:00",
   "milestones": {
     "youtube": {
       "milestone": "YT Tier-1 (fan funding)",
@@ -63,7 +63,7 @@
         "uploads_30d": 5
       },
       "have": {
-        "followers": 544,
+        "followers": 545,
         "minutes_60d": 0,
         "uploads_30d": 0
       }
